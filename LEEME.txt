@@ -1,0 +1,22 @@
+Sitio creado con el Editor Bootstrap 5
+=========================================
+
+Abre index.html en el navegador o sube TODA la carpeta a cualquier
+alojamiento web (no necesita servidor especial).
+
+Páginas:
+  - index.html  (index)
+  - catalogo.html  (Catalogo)
+  - tallas.html  (Tallas)
+  - contacto.html  (Contacto)
+  - testimonios.html  (Testimonios)
+
+Funciones que dependen de un servicio externo:
+  - Bootstrap e iconos: cdn.jsdelivr.net. Actívalo en Sitio → Exportación para incluirlos en el ZIP.
+  - Tipografías: fonts.googleapis.com. Sin conexión se usan las tipografías de respaldo.
+  - Videos: YouTube / Vimeo. Se reproducen desde esos servicios.
+
+Carpetas:
+  css/      site.css (identidad visual) y un .css por página
+  js/       site.js (menú, animaciones…)
+  assets/   imágenes, videos y archivos del sitio
